@@ -27,7 +27,7 @@ for i, post in enumerate(posts[:5]):
     text_container = post.css("[slot='text-body']")
     if text_container:
         print("Found text-body container!")
-        print(text_container.first.get_all_text(strip=True)[:300])
+        print(text_container[0].get_all_text(strip=True)[:300])
     else:
         # Check all text inside
         print("Fallback text:")

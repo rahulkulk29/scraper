@@ -109,3 +109,6 @@ output/*/index.html
 docs/_build
 public/
 web/
+
+# Credentials
+ServiceAccountKey.json
